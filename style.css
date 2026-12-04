@@ -7,10 +7,12 @@
   --accent: #e5322d;
   --accent-bg: #d42a25;
   --accent-soft: #fdecea;
+  --accent-text: #c0241f;
   --ok: #1f9d55;
   --ok-soft: #e6f6ed;
   --warn: #b7791f;
   --warn-soft: #fdf5e3;
+  --warn-text: #8a5a0f;
   --note: #eceef2;
   --radius: 12px;
 }
@@ -24,10 +26,12 @@
     --accent: #ff5a52;
     --accent-bg: #c2231f;
     --accent-soft: #3a1f1e;
+    --accent-text: #ff5a52;
     --ok: #3ccf7d;
     --ok-soft: #173225;
     --warn: #f0b443;
     --warn-soft: #3a2f17;
+    --warn-text: #f0b443;
     --note: #262c35;
   }
 }
@@ -106,14 +110,14 @@ textarea { min-height: 90px; resize: vertical; }
 .step .num {
   flex: none; width: 28px; height: 28px; border-radius: 50%;
   display: grid; place-items: center; font-weight: 700; font-size: 14px;
-  background: var(--accent-soft); color: var(--accent);
+  background: var(--accent-soft); color: var(--accent-text);
 }
 .step.done .num { background: var(--note); color: var(--sub); }
 .step.done h3 { text-decoration: line-through; color: var(--sub); }
 /* 手順：次にやる1つだけを強くする */
 .step.next { border: 2px solid var(--accent-bg); }
 .step.next h3 { font-size: 17px; }
-.next-label { font-size: 13px; font-weight: 700; color: var(--accent); margin: 0 0 2px; }
+.next-label { font-size: 13px; font-weight: 700; color: var(--accent-text); margin: 0 0 2px; }
 /* いますぐやること：番号は見出しの頭に小さく */
 .step-no { font-size: 14px; color: var(--sub); margin-right: 6px; }
 /* トップ：主役のボタンの上の、気持ちの言葉 */
@@ -122,10 +126,10 @@ textarea { min-height: 90px; resize: vertical; }
 .step ul { margin: 6px 0; padding-left: 20px; font-size: 14px; }
 .badge {
   display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px;
-  border-radius: 99px; background: var(--accent-soft); color: var(--accent); margin-left: 6px; vertical-align: 2px;
+  border-radius: 99px; background: var(--accent-soft); color: var(--accent-text); margin-left: 6px; vertical-align: 2px;
 }
 .badge.ok { background: var(--note); color: var(--sub); }
-.badge.warn { background: var(--warn-soft); color: var(--warn); }
+.badge.warn { background: var(--warn-soft); color: var(--warn-text); }
 .progress { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 6px 0; }
 .progress > div { height: 100%; background: var(--sub); }
 pre.doc {
@@ -151,7 +155,7 @@ pre.doc {
 .viewer { position: fixed; inset: 0; background: rgba(0,0,0,.85); display: grid; place-items: center; z-index: 30; padding: 16px; }
 .viewer img { max-width: 100%; max-height: 100%; }
 .contact { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
-.contact a { color: var(--accent); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.contact a { color: var(--accent-text); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .font-btn {
   margin-left: auto; flex: none; background: rgba(255,255,255,.18); color: #fff;
   border: 1px solid rgba(255,255,255,.5); border-radius: 99px; padding: 3px 12px; font: inherit; font-size: 13px; cursor: pointer;
