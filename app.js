@@ -997,7 +997,7 @@ async function paneDocs(c, pane) {
         <li>2枚以上になったら、つづり目に<b>契印</b>（はんこ）を押す</li>
         <li>封筒に書く相手と自分の住所・名前は、本文と同じにする</li>
         <li>書き間違えたら、作り直すのがいちばん簡単です</li>
-        ${latin ? '<li style="color:var(--accent)">英字は固有名詞にしか使えません。英字が入っていないか確認してください</li>' : ''}
+        ${latin ? '<li style="color:var(--accent-text)">英字は固有名詞にしか使えません。英字が入っていないか確認してください</li>' : ''}
       </ul>`;
   };
   pane.querySelector('#copyBtn').onclick = () => copyText(getText());
