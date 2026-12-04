@@ -6,7 +6,7 @@ main.guide { font-size: 16px; }
 .guide .lead { font-size: 17px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
 .guide ul, .guide ol { padding-left: 22px; }
 .guide li { margin: 6px 0; }
-.guide a { color: var(--accent); }
+.guide a { color: var(--accent-text); }
 .guide a.btn { color: #fff; }
 .guide a.btn.big { margin-top: 24px; }
 .now-box { background: var(--accent-soft); border-radius: var(--radius); padding: 4px 16px 8px; margin-top: 28px; }
