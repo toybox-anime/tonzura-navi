@@ -13,7 +13,6 @@ UPDATED_ISO = "2026-12-01"
 
 SRC = {
     "pp_help": ("PayPay ヘルプ：不正利用・詐欺対策について", "https://paypay.ne.jp/help/c0176/"),
-    "pp_report": ("PayPay ヘルプ：詐欺の疑いがある取引の報告", "https://paypay.ne.jp/help/c0363/"),
     "pp_report_how": ("PayPay ヘルプ：詐欺等の疑いがある送る・受け取るを利用した取引を報告したい", "https://paypay.ne.jp/help/c0538/"),
     "pp_hosho": ("PayPay ヘルプ：不正利用の補償について", "https://paypay.ne.jp/help/c0117/"),
     "pp_limit": ("PayPay ヘルプ：受け取り期限", "https://paypay.ne.jp/help/c0091/"),
