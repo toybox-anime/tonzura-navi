@@ -689,7 +689,7 @@ function renderHome() {
       <label class="btn sub-btn small" style="margin:0">読み込む<input type="file" id="importFile" accept="application/json" hidden></label>
     </div>
     ${heartCard()}
-    <footer class="note">このアプリは手続きの案内と文書の下書きを作るツールで、法律相談ではありません。具体的な判断は弁護士・司法書士・警察などに相談してください。内容は2026年10月時点のPayPay公式ヘルプなどをもとにしています。<br>運営：ナノトイラボ（<a href="about.html">運営者情報・プライバシーポリシー</a>）</footer>`;
+    <footer class="note">このアプリは手続きの案内と文書の下書きを作るツールで、法律相談ではありません。具体的な判断は弁護士・司法書士・警察などに相談してください。内容は2026年12月時点のPayPay公式ヘルプなどをもとにしています。<br>運営：ナノトイラボ（<a href="about.html">運営者情報・プライバシーポリシー</a>）</footer>`;
 
   // index.html に直接書いた「できること」「安心して使ってもらうために」をホームに差し込む
   if (introEl) $app.querySelector('#introSlot').replaceWith(introEl);
