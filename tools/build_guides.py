@@ -7,7 +7,7 @@ from pathlib import Path
 from html import escape
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://toybox-anime.github.io/tonzura-navi/"
+SITE = "https://tonzura.nano-toy-lab.com/"
 UPDATED = "2026年12月1日"
 UPDATED_ISO = "2026-12-01"
 
