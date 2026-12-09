@@ -88,7 +88,7 @@ function download(name, text, type = 'text/plain') {
 const v = (c, k, ph) => (c[k] && String(c[k]).trim()) || `【${ph}】`;
 
 // ---------- 共有（予防のために広める） ----------
-const SITE_URL = 'https://toybox-anime.github.io/tonzura-navi/';
+const SITE_URL = 'https://tonzura.nano-toy-lab.com/';
 const SHARE_TEXT = `PayPayの詐欺、知っておくと防げること
 ・「PayPayで返金します」と言われて操作すると、逆にお金を送らされる手口がある
 ・相手が「受け取り待ち」のうちなら、送金は取り消せる

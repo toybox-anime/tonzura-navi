@@ -2,7 +2,7 @@
 
 PayPayでお金を送ったあと、相手と連絡が取れなくなった人・詐欺にあったかもしれない人が、**次に何をすればいいかを順番に確認できる**無料のWebツールです。
 
-**https://toybox-anime.github.io/tonzura-navi/**
+**https://tonzura.nano-toy-lab.com/**
 
 <p>
   <img src=".github/readme/01_home.png" width="240" alt="トップ画面">
@@ -73,6 +73,6 @@ python tools/check.py
 
 ナノトイラボ（現役のSEが休日に個人で開発・運営しています）。PayPay株式会社や警察などの公的機関とは関係ありません。
 
-運営者情報・お問い合わせ：https://toybox-anime.github.io/tonzura-navi/about.html
+運営者情報・お問い合わせ：https://tonzura.nano-toy-lab.com/about.html
 
 個別の被害のご相談や、回収のご依頼にはお答えできません。困っているときは、警察相談専用電話（#9110）や消費者ホットライン（188）などの公的な窓口に相談してください。

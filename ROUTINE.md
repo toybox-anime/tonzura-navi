@@ -1,7 +1,7 @@
 # 改善ルーティンの掟（Claudeクラウドルーティン用）
 
 3日に1回、クラウドのClaudeがこのリポジトリを読み、**小さく安全な改善を1つ**実装してPRを出す。
-人間がPRをマージすると、GitHub Pages（https://toybox-anime.github.io/tonzura-navi/）にそのまま公開される。
+人間がPRをマージすると、GitHub Pages（https://tonzura.nano-toy-lab.com/）にそのまま公開される。
 
 このツールは、PayPayなどで送金して相手に逃げられた人・詐欺にあったかもしれない人のためのもの。
 **だまされた人に寄り添うこと**と、**書いてある情報が正しいこと**を、何より大事にする。
