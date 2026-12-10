@@ -45,6 +45,8 @@ SRC = {
     "pp_todokanai": ("PayPay ヘルプ：PayPay残高を送ったが受け取りされていない/届いていない", "https://paypay.ne.jp/help/c0093/"),
     "pp_send_guide": ("PayPay：PayPay残高を送る（グループ支払いの作り方）", "https://paypay.ne.jp/guide/send/"),
     "pp_group_article": ("PayPay：旅行の精算もらくらく便利！PayPayのグループ支払い", "https://paypay.ne.jp/article/group-payment-travel/"),
+    "pp_kakunin_tel": ("PayPay ヘルプ：ご利用状況等の確認の連絡について（不正利用確認専用窓口）", "https://paypay.ne.jp/help/c0474/"),
+    "pp_tel_notice": ("PayPay：PayPayをかたる不審な電話にご注意ください", "https://paypay.ne.jp/notice/20190703/01/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -710,6 +712,39 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_pointcode_notice", "pp_pointcode_help"],
+    },
+    {
+        "slug": "denwa",
+        "updated": "2026-12-11",
+        "title": "「PayPayです」と電話がかかってきた。本物か確かめるには",
+        "desc": "PayPayを名乗る電話がかかってきたときに、本物かどうかを確かめる手がかりをまとめました。PayPayの不正利用確認専用窓口の番号と、PayPayが電話で聞かないこと、迷ったときの確かめ方。",
+        "lead": "PayPayは、<b>登録している口座情報、名前や生年月日を電話で聞くことはない</b>としています。聞かれたら答えず、いったん電話を切ってください。",
+        "body": """
+<h2>1. PayPayから電話が来ることはある</h2>
+<p>PayPayは、アカウントの不正利用が疑われるときなど、利用状況によっては<b>不正利用確認専用窓口</b>から連絡することがあるとしています。</p>
+<ul>
+<li>電話番号：<b>0800-700-9085</b>（通話料無料）</li>
+<li>窓口時間：平日9:00〜18:00</li>
+<li>不正利用の確認のための窓口で、ほかの問い合わせには使えません</li>
+</ul>
+<p>この窓口から連絡があった場合は、回答してほしいとPayPayは案内しています（10〜15分ほど）。</p>
+
+<h2>2. それでも、電話で聞かれないこと</h2>
+<p>PayPayの名前をかたって、口座情報、名前や生年月日を聞き出す電話が確認されています。PayPayは、<b>登録している口座情報、名前や生年月日を電話でたずねることはない</b>とし、不審な電話には答えないよう呼びかけています。</p>
+
+<h2>3. 迷ったら、いったん切って自分で確かめる</h2>
+<ul>
+<li>電話を切り、PayPayアプリや公式ヘルプに載っている番号に<b>自分からかけ直す</b></li>
+<li>PayPayのカスタマーサポート：<b>0120-990-634</b>（24時間）。かけ間違いに注意</li>
+</ul>
+
+<h2>4. 答えてしまった・お金を送ってしまったら</h2>
+<ul>
+<li>身に覚えのない支払いや送金が出ている → <a href="fusei-riyou.html">身に覚えのない支払い・送金があったら</a></li>
+<li>言われるままに自分で送ってしまった → <a href="renraku-torenai.html">最初にやること</a>、<a href="keisatsu-soudan.html">警察に相談する前にそろえるもの</a></li>
+</ul>
+""",
+        "sources": ["pp_kakunin_tel", "pp_tel_notice", "pp_contact"],
     },
     {
         "slug": "fushin-app",
