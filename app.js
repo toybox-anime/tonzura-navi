@@ -103,6 +103,7 @@ const GUIDES = [
   ['guide/saigai-dm.html', '「寄付になる」「多めに返金」のSNS・DMから送金した'],
   ['guide/task-fukugyou.html', '「簡単なタスクで稼げる」副業でお金を送った'],
   ['guide/toushi-romance.html', '投資・副業・ロマンス詐欺でPayPay送金した'],
+  ['guide/torimodoshi-gyousha.html', '「被害金を取り戻せます」という広告・連絡に注意'],
   ['guide/kashikin.html', '友だちに貸したお金が返ってこない'],
   ['guide/fusei-riyou.html', '身に覚えのない支払い・送金があった（不正利用）'],
 ];
