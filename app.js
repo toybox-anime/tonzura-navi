@@ -120,6 +120,7 @@ const GUIDES = [
   ['guide/login-tsuchi.html', '身に覚えのないログイン・パスワード再設定の通知が来た'],
   ['guide/fushin-app.html', '知らないアプリを入れてしまった・遠隔操作されたかも'],
   ['guide/funshitsu.html', 'スマホをなくした・盗まれた（PayPayを止める）'],
+  ['guide/charge.html', '心当たりのないチャージがある'],
   ['guide/fusei-riyou.html', '身に覚えのない支払い・送金があった（不正利用）'],
 ];
 function shareLine() {
