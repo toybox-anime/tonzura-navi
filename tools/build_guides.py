@@ -30,6 +30,8 @@ SRC = {
     "npa_goiken": ("警察庁：ご意見、各種相談・情報提供等（110番と#9110の使い分け）", "https://www.npa.go.jp/goiken_index.html"),
     "npa_cyber": ("警察庁：サイバー事案に関する相談・通報窓口", "https://www.npa.go.jp/bureau/cyber/soudan.html"),
     "mpd_auction": ("警視庁：身近に潜む犯罪（オークション・フリマ詐欺）への注意点", "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/auction_hurima.html"),
+    "pp_baibai": ("PayPay：PayPayアカウントの売買・譲渡を行わないでください（2026年10月）", "https://paypay.ne.jp/notice/20261014/s-01/"),
+    "pp_kinshi": ("PayPay ヘルプ：PayPay利用時の禁止事項について", "https://paypay.ne.jp/help/c0442/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -478,6 +480,37 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_genkinka", "pp_terms_balance", "pp_limit"],
+    },
+    {
+        "slug": "account-baibai",
+        "updated": "2026-12-10",
+        "title": "「PayPayアカウント買います」「ちょっと貸して」に注意（売買・譲渡）",
+        "desc": "SNSなどで「PayPayアカウントを買い取ります」「貸してくれたらお礼します」と持ちかけられたら。PayPayは売買・譲渡を禁止しており、詐欺に使われたり、自分が警察の捜査の対象になったりするおそれがあります。",
+        "lead": "「アカウントを売ってくれたらお金を払います」「少しだけ貸して」。そんな話には乗らないでください。<b>PayPayは、アカウントの売買・譲渡をしないよう呼びかけています。</b>",
+        "body": """
+<h2>PayPayが出した注意（2026年10月）</h2>
+<p>PayPayによると、アカウントの売買・譲渡を通じたトラブルや、<b>摘発・逮捕の事例</b>が確認されています。</p>
+
+<h2>渡してしまうと、どうなるおそれがあるか</h2>
+<ul>
+<li>犯罪グループの<b>詐欺</b>や、違法なお金の移動（<b>マネーロンダリング</b>）に使われることがある</li>
+<li>アカウントにひもづく<b>名前・電話番号・メールアドレス・取引履歴</b>などが犯罪者に渡り、別の詐欺やトラブルに使われる危険がある</li>
+<li>自分に犯罪の認識がなくても、「犯罪の手助けをした」として、<b>警察の捜査や取り調べの対象になる</b>ことがある</li>
+<li>PayPayは売買・譲渡を利用規約で禁止しており、見つかり次第アカウントを止めている</li>
+</ul>
+
+<h2>「貸すだけ」「家族だから」も違反になります</h2>
+<p>PayPayのヘルプでは、<b>アカウントを登録した人と、実際に使う人が違う場合</b>を、規約違反の例に挙げています。家族の間での利用、アカウントの貸し借り、売買もここに入ります。</p>
+<p>また、SNSなどに自分のMyコードを載せて、不特定多数から残高を受け取ることも、規約違反の例に挙がっています。</p>
+
+<h2>持ちかけられたら・渡してしまったら</h2>
+<ul>
+<li>持ちかけられても、応じない。やりとりはスクショで残しておく</li>
+<li>もう渡してしまった、不安なことがある → 警察相談専用電話 <b>#9110</b> に相談する（<a href="keisatsu-soudan.html">相談の前にそろえるもの</a>）</li>
+<li>お金のトラブルになった → 消費者ホットライン <b>188</b></li>
+</ul>
+""",
+        "sources": ["pp_baibai", "pp_kinshi"],
     },
     {
         "slug": "fusei-riyou",
