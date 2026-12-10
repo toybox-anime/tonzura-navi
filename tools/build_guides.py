@@ -51,6 +51,7 @@ SRC = {
     "pp_phishing": ("PayPay ヘルプ：PayPayをかたるフィッシングメールについて", "https://paypay.ne.jp/help/c0143/"),
     "pp_security": ("PayPay：不正やトラブルへの対策（被害を最小限に抑えるために）", "https://paypay.ne.jp/security/phishing/"),
     "pp_ninsho": ("PayPay ヘルプ：アカウント認証による取引制限解除の方法", "https://paypay.ne.jp/help/c0534/"),
+    "pp_funshitsu": ("PayPay ヘルプ：携帯電話を紛失した場合のPayPayアプリの利用停止・再開について", "https://paypay.ne.jp/help/c0080/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -882,6 +883,38 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_app_notice", "pp_hosho", "pp_help"],
+    },
+    {
+        "slug": "funshitsu",
+        "updated": "2026-12-11",
+        "title": "スマホをなくした・盗まれた。PayPayを止めるには",
+        "desc": "スマホをなくした・盗まれたときに、PayPayの利用を止める方法（紛失・盗難専用窓口 0120-990-633）と、見つかったときの再開のしかたを、PayPay公式ヘルプをもとにまとめました。",
+        "lead": "まず、PayPayの<b>携帯電話紛失・盗難専用窓口 0120-990-633</b>（24時間・365日）に電話してください。",
+        "body": """
+<h2>1. 紛失・盗難専用窓口に電話する</h2>
+<ul>
+<li>電話番号：<b>0120-990-633</b>（24時間受付・土日祝日を含む365日）</li>
+<li>かける前に、<b>PayPayに登録している携帯電話番号</b>を確かめておく</li>
+<li>PayPayは、本人の情報を確かめたうえで、アカウントの停止を検討するとしています</li>
+<li>この番号は紛失・盗難の専用窓口です。ほかの問い合わせは<a href="https://paypay.ne.jp/help/c0005/" target="_blank" rel="noopener">PayPayの問い合わせ先</a>へ</li>
+</ul>
+
+<h2>2. 海外でなくしたとき</h2>
+<ul>
+<li>海外専用の紛失・盗難窓口：<b>+81 50-3652-3923</b>（24時間受付、通話料は自己負担）</li>
+<li>日本語以外の言語には対応していません</li>
+</ul>
+
+<h2>3. PayPayカードは別の手続き</h2>
+<p>PayPayに登録しているPayPayカードは、PayPayの紛失・盗難窓口では止められません。PayPayアプリか、PayPayカードの会員メニューから手続きします（PayPayカードは、PayPayカード株式会社のサービスです）。</p>
+
+<h2>4. 見つかった・利用を再開したいとき</h2>
+<p>アプリにログインしてから、停止したときに伝えられた<b>「4桁の解除番号」</b>を入力すると、自分で制限を解除できます。家族などが代わりに停止の連絡をした場合は、本人が紛失・盗難専用窓口に連絡します。</p>
+
+<h2>5. 身に覚えのない支払い・送金があったら</h2>
+<p>取引履歴に自分がしていない取引があれば、<a href="fusei-riyou.html">身に覚えのない支払い・送金があったら</a>の手順に進んでください。補償の申請の前に、警察への届出が必要です。</p>
+""",
+        "sources": ["pp_funshitsu", "pp_contact", "pp_hosho"],
     },
     {
         "slug": "fusei-riyou",
