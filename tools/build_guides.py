@@ -32,6 +32,7 @@ SRC = {
     "mpd_auction": ("警視庁：身近に潜む犯罪（オークション・フリマ詐欺）への注意点", "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/auction_hurima.html"),
     "pp_baibai": ("PayPay：PayPayアカウントの売買・譲渡を行わないでください（2026年10月）", "https://paypay.ne.jp/notice/20261014/s-01/"),
     "pp_kinshi": ("PayPay ヘルプ：PayPay利用時の禁止事項について", "https://paypay.ne.jp/help/c0442/"),
+    "pp_fusei_notice": ("PayPay：PayPayアカウントの不正利用や詐欺にご注意ください（2026年8月）", "https://paypay.ne.jp/notice/20260828/s-01/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -514,6 +515,7 @@ PAGES = [
     },
     {
         "slug": "fusei-riyou",
+        "updated": "2026-12-10",
         "title": "身に覚えのないPayPayの支払い・送金があったら（不正利用・乗っ取り）",
         "desc": "自分では操作していないのにPayPayで支払いや送金がされていた。乗っ取りやスマホの紛失による不正利用のときにやること、補償の条件（60日以内・警察への届出など）をPayPay公式ヘルプをもとにまとめました。",
         "lead": "自分で送ってしまったのか、勝手に使われたのかで、<b>相談する窓口も、補償も変わります</b>。まずどちらかを確かめましょう。",
@@ -544,8 +546,26 @@ PAGES = [
 </ul>
 <p>本人に故意や重大な過失があった場合は、補償されないことがあります。ほかから補償を受けられる場合は、その差額が対象です。審査には、申請から2〜3か月ほどかかります。</p>
 <p>申請の前に本人確認を済ませておくと、確認がスムーズになると案内されています。</p>
+
+<h2>よくある入口</h2>
+<p>PayPayは、不正利用の例として次のようなものを挙げています。</p>
+<ul>
+<li><b>ほかのサービスのアカウントが乗っ取られ</b>、連携しているPayPayアカウントまで使われる</li>
+<li>SNSやメールから<b>偽のPayPayログイン画面</b>などに誘導され、パスワードを盗まれる（盗んだ個人情報で電話番号を乗っ取る<b>「SIMスワップ詐欺」</b>に使われることもあります）</li>
+<li>スマホをなくした・盗まれた</li>
+</ul>
+
+<h2>いますぐ・これからの対策</h2>
+<ul>
+<li><b>突然スマホで通信できなくなった</b>（電話やネットが使えない）ときは、すぐに携帯電話会社に連絡する。SIMスワップ詐欺の被害が広がる前の連絡が大切です</li>
+<li>身に覚えのない利用があったら、<b>すべての端末からログアウト</b>し、パスワードを変える</li>
+<li>ほかのサービスでも、パスワードの使い回しをやめ、<b>2段階認証</b>を設定する</li>
+<li>メールやSNSのリンクは安易に開かず、公式サイトや公式アプリから直接確かめる</li>
+<li>利用履歴やログイン履歴を、ときどき確認する</li>
+<li>スマホの<b>画面ロック</b>と、PayPayの<b>端末認証</b>を設定しておく</li>
+</ul>
 """,
-        "sources": ["pp_hosho", "pp_help", "pp_contact"],
+        "sources": ["pp_hosho", "pp_help", "pp_contact", "pp_fusei_notice"],
     },
 ]
 
