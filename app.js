@@ -108,6 +108,7 @@ const GUIDES = [
   ['guide/torimodoshi-gyousha.html', '「被害金を取り戻せます」という広告・連絡に注意'],
   ['guide/kashikin.html', '友だちに貸したお金が返ってこない'],
   ['guide/genkinka.html', '「PayPayマネーライトを現金化します」というサービスに注意'],
+  ['guide/account-baibai.html', '「PayPayアカウント買います」「ちょっと貸して」に注意'],
   ['guide/fusei-riyou.html', '身に覚えのない支払い・送金があった（不正利用）'],
 ];
 function shareLine() {
