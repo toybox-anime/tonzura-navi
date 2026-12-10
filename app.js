@@ -35,6 +35,7 @@ const idb = (() => {
       const req = fn(t.objectStore('images'));
       t.oncomplete = () => res(req && req.result);
       t.onerror = () => rej(t.error);
+      t.onabort = () => rej(t.error);
     });
   }
   return {
@@ -923,12 +924,18 @@ async function paneEvidence(c, pane) {
   };
   pane.querySelector('#imgIn').onchange = async (e) => {
     const files = [...e.target.files];
+    let saved = 0;
     for (const f of files) {
       const d = f.lastModified ? new Date(f.lastModified).toISOString() : new Date().toISOString();
-      await idb.put({ id: uid(), caseId: c.id, name: f.name, date: d, blob: f, kind: pane.querySelector('#imgKind').value });
+      try {
+        await idb.put({ id: uid(), caseId: c.id, name: f.name, date: d, blob: f, kind: pane.querySelector('#imgKind').value });
+        saved++;
+      } catch (err) { /* 容量不足など。保存できた分だけ数える */ }
     }
-    c.images = (c.images || 0) + files.length;
-    touch(c); toast(`${files.length}枚保存しました`); render();
+    c.images = (c.images || 0) + saved;
+    touch(c);
+    toast(saved === files.length ? `${saved}枚保存しました` : `${saved}枚だけ保存できました（端末の空き容量を確認してください）`);
+    render();
   };
   const dl = pane.querySelector('#imgDl');
   if (dl) dl.onclick = () => imgs.forEach((i, n) => setTimeout(() => {
@@ -1145,11 +1152,14 @@ async function importAll(e) {
     const data = JSON.parse(await f.text());
     if (!Array.isArray(data.cases)) throw new Error();
     if (!confirm('今のデータを上書きして読み込みます。よろしいですか？')) return;
-    for (const i of await idb.all()) await idb.del(i.id);
+    // 先に読み込み用の画像をすべて取り出し、読めると分かってから今の画像を消す（途中で失敗してもデータが消えないように）
+    const restored = [];
     for (const i of data.images || []) {
       const blob = await (await fetch(i.data)).blob();
-      await idb.put({ id: i.id, caseId: i.caseId, name: i.name, date: i.date, kind: i.kind, blob });
+      restored.push({ id: i.id, caseId: i.caseId, name: i.name, date: i.date, kind: i.kind, blob });
     }
+    for (const i of await idb.all()) await idb.del(i.id);
+    for (const r of restored) await idb.put(r);
     delete data.images;
     state = data; save(); toast('読み込みました'); render();
   } catch (err) { toast('読み込めないファイルです'); }
