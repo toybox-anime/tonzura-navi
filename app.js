@@ -35,7 +35,7 @@ const idb = (() => {
       const req = fn(t.objectStore('images'));
       t.oncomplete = () => res(req && req.result);
       t.onerror = () => rej(t.error);
-      t.onabort = () => rej(t.error);
+      t.onabort = () => rej(t.error || new Error('aborted'));
     });
   }
   return {
@@ -932,6 +932,7 @@ async function paneEvidence(c, pane) {
         saved++;
       } catch (err) { /* 容量不足など。保存できた分だけ数える */ }
     }
+    if (!saved) return toast('保存できませんでした（端末の空き容量を確認してください）');
     c.images = (c.images || 0) + saved;
     touch(c);
     toast(saved === files.length ? `${saved}枚保存しました` : `${saved}枚だけ保存できました（端末の空き容量を確認してください）`);
@@ -1158,8 +1159,16 @@ async function importAll(e) {
       const blob = await (await fetch(i.data)).blob();
       restored.push({ id: i.id, caseId: i.caseId, name: i.name, date: i.date, kind: i.kind, blob });
     }
-    for (const i of await idb.all()) await idb.del(i.id);
-    for (const r of restored) await idb.put(r);
+    const old = await idb.all();
+    try {
+      for (const i of old) await idb.del(i.id);
+      for (const r of restored) await idb.put(r);
+    } catch (err) {
+      // 書き込みに失敗したら、元の画像を戻す
+      for (const i of await idb.all()) { try { await idb.del(i.id); } catch (e) { /* 続ける */ } }
+      for (const i of old) { try { await idb.put(i); } catch (e) { /* 続ける */ } }
+      return toast('端末の空き容量が足りず、読み込みを取りやめました。今のデータはそのままです');
+    }
     delete data.images;
     state = data; save(); toast('読み込みました'); render();
   } catch (err) { toast('読み込めないファイルです'); }
