@@ -102,6 +102,7 @@ const GUIDES = [
   ['guide/keisatsu-soudan.html', '警察に相談する前に、そろえておくもの'],
   ['guide/keikoku.html', '送るときに「警告」が出た。いったん止まって確かめること'],
   ['guide/shiranai-seikyu.html', '知らない人からの「請求」／「未払い」「未納」のメール・SMS'],
+  ['guide/todokanai.html', '「送った」と言われたのに届いていない（受け取る側）'],
   ['guide/henkin-sagi.html', '「PayPayで返金します」は詐欺の合図'],
   ['guide/ticket-sagi.html', 'チケット・フリマの先払いで相手が消えた'],
   ['guide/akushitsu-tsuhan.html', 'ネット通販で「送る」で払ったのに商品が届かない'],
