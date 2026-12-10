@@ -40,6 +40,7 @@ SRC = {
     "pp_okomari": ("PayPay ヘルプ：送る・受け取るでお困りの場合", "https://paypay.ne.jp/help/c0432/"),
     "pp_shiranai": ("PayPay ヘルプ：知らない人からメッセージや請求が届いた（ブロックの方法等）", "https://paypay.ne.jp/help/c0307/"),
     "pp_minou": ("PayPay：各種サービスの未払いや公金の未納を騙るフィッシングメール・SMSにご注意ください（2026年5月）", "https://paypay.ne.jp/notice/20260518/s-01/"),
+    "npa_hakusho": ("警察庁：令和7年版 犯罪被害者白書 相談先一覧（#9110の受付時間）", "https://www.npa.go.jp/hanzaihigai/whitepaper/2025/zenbun/siryo/siryo-9.html"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -197,7 +198,7 @@ PAGES = [
     },
     {
         "slug": "keisatsu-soudan",
-        "updated": "2026-12-10",
+        "updated": "2026-12-11",
         "title": "PayPayの送金被害を警察に相談する前に、そろえておくもの",
         "desc": "PayPayで送ったお金の被害を警察に相談するとき、何を保存して持っていけばいいかをまとめました。#9110と110番の使い分け、事前の電話、PayPayへの報告もあわせて。",
         "lead": "警察に相談すると決めたら、まずは手元の画面を保存するところから。<b>保存しておくと、説明しやすくなります。</b>",
@@ -205,7 +206,7 @@ PAGES = [
 <h2>1. どこに相談するか</h2>
 <ul>
 <li>いま危ない目にあっている、事件が起きている → <b>110番</b></li>
-<li>緊急ではない相談 → 警察相談専用電話 <b>#9110</b>、または最寄りの警察署（電話をかけた地域の警察の相談窓口につながります）</li>
+<li>緊急ではない相談 → 警察相談専用電話 <b>#9110</b>、または最寄りの警察署（電話をかけた地域の警察の相談窓口につながります）。受付は<b>平日8:30〜17:15</b>が基本で、都道府県によって異なります。土日・祝日や時間外は、一部をのぞき当直か音声案内での対応です</li>
 </ul>
 <p>ネットでの被害なら、警察庁のページから<b>オンラインで相談・通報する窓口</b>もあります（ファイルも添付できます）。</p>
 
@@ -230,7 +231,7 @@ PAGES = [
 <p>詐欺の疑いがある「送る・受け取る」の取引は、アプリから報告できます（<b>過去90日以内</b>の取引）。「送る」→ 相手とのチャット → 取引をタップ →「取引を報告する」の順です。くわしくは<a href="renraku-torenai.html">連絡が取れないときのページ</a>を見てください。</p>
 <p>あわせて、消費者ホットライン <b>188</b> でも相談できます。</p>
 """,
-        "sources": ["npa_goiken", "npa_cyber", "mpd_auction", "pp_report_how"],
+        "sources": ["npa_goiken", "npa_cyber", "mpd_auction", "pp_report_how", "npa_hakusho"],
     },
     {
         "slug": "keikoku",
