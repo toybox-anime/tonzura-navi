@@ -99,6 +99,7 @@ const GUIDES = [
   ['guide/torikeshi.html', 'PayPayの送金は取り消せる？「受け取り待ち」なら間に合う'],
   ['guide/renraku-torenai.html', '送った相手と連絡が取れない・ブロックされた'],
   ['guide/keisatsu-soudan.html', '警察に相談する前に、そろえておくもの'],
+  ['guide/keikoku.html', '送るときに「警告」が出た。いったん止まって確かめること'],
   ['guide/henkin-sagi.html', '「PayPayで返金します」は詐欺の合図'],
   ['guide/ticket-sagi.html', 'チケット・フリマの先払いで相手が消えた'],
   ['guide/akushitsu-tsuhan.html', 'ネット通販で「送る」で払ったのに商品が届かない'],
