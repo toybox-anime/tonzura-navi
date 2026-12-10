@@ -41,6 +41,7 @@ SRC = {
     "pp_shiranai": ("PayPay ヘルプ：知らない人からメッセージや請求が届いた（ブロックの方法等）", "https://paypay.ne.jp/help/c0307/"),
     "pp_minou": ("PayPay：各種サービスの未払いや公金の未納を騙るフィッシングメール・SMSにご注意ください（2026年5月）", "https://paypay.ne.jp/notice/20260518/s-01/"),
     "npa_hakusho": ("警察庁：令和7年版 犯罪被害者白書 相談先一覧（#9110の受付時間）", "https://www.npa.go.jp/hanzaihigai/whitepaper/2025/zenbun/siryo/siryo-9.html"),
+    "pp_app_notice": ("PayPay：不審なサイトやリンク先からのアプリのダウンロードにご注意ください（2026年9月）", "https://paypay.ne.jp/notice/20260907/s-01/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -663,6 +664,39 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_pointcode_notice", "pp_pointcode_help"],
+    },
+    {
+        "slug": "fushin-app",
+        "updated": "2026-12-11",
+        "title": "知らないアプリを入れてしまった・スマホを遠隔操作されたかも（PayPay）",
+        "desc": "メールやSNSの広告から誘導されてアプリを入れたら、スマホを乗っ取られ、PayPayで身に覚えのない送金や決済をされるおそれがあります。入れてしまったときに確かめることを、PayPay公式のお知らせをもとにまとめました。",
+        "lead": "不審なアプリを入れてしまったかもしれないときは、まず<b>PayPayアプリの「取引履歴」</b>を開いて、身に覚えのない送金や決済がないか確かめてください。",
+        "body": """
+<h2>1. どういう手口か</h2>
+<p>不審なメールやSNS上の広告などから誘導されたサイトやリンク先で、アプリをダウンロード・インストールした結果、スマホが<b>マルウェア</b>（悪意のあるアプリ）に感染し、第三者に操作される事例が確認されています。</p>
+<p>感染すると、スマホが<b>遠隔操作</b>され、PayPayで<b>身に覚えのない送金や決済</b>が行われるおそれがあります。</p>
+
+<h2>2. 入れてしまったら、取引履歴を確かめる</h2>
+<ul>
+<li>PayPayアプリの<b>「取引履歴」</b>を開き、自分がしていない送金や決済がないか確かめる</li>
+<li>気になる取引があれば、画面を保存しておく</li>
+</ul>
+
+<h2>3. 身に覚えのない送金・決済があったら</h2>
+<p>PayPayは、補償の内容を確かめ、条件に当てはまるときは<b>補償の申請を検討</b>するよう案内しています。</p>
+<ul>
+<li>補償の申請より<b>先に、警察への被害の届出</b>が必要です</li>
+<li>申請は、損害が出た日から<b>60日以内</b>です</li>
+</ul>
+<p>手順と条件は、<a href="fusei-riyou.html">身に覚えのない支払い・送金があったら</a>にまとめています。</p>
+
+<h2>4. これから防ぐために</h2>
+<ul>
+<li>メールやSMS、SNSの広告のリンクから、アプリをダウンロード・インストールしない</li>
+<li>PayPayをかたる請求や督促のメール・SMSにも注意する（<a href="shiranai-seikyu.html">「未払い」「未納」のメール・SMS</a>）</li>
+</ul>
+""",
+        "sources": ["pp_app_notice", "pp_hosho", "pp_help"],
     },
     {
         "slug": "fusei-riyou",

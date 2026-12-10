@@ -113,6 +113,7 @@ const GUIDES = [
   ['guide/genkinka.html', '「PayPayマネーライトを現金化します」というサービスに注意'],
   ['guide/account-baibai.html', '「PayPayアカウント買います」「ちょっと貸して」に注意'],
   ['guide/pointcode.html', 'PayPayポイントコードを、フリマ・金券サイトで売らない・買わない'],
+  ['guide/fushin-app.html', '知らないアプリを入れてしまった・遠隔操作されたかも'],
   ['guide/fusei-riyou.html', '身に覚えのない支払い・送金があった（不正利用）'],
 ];
 function shareLine() {
