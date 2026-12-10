@@ -115,6 +115,7 @@ const GUIDES = [
   ['guide/account-baibai.html', '「PayPayアカウント買います」「ちょっと貸して」に注意'],
   ['guide/pointcode.html', 'PayPayポイントコードを、フリマ・金券サイトで売らない・買わない'],
   ['guide/denwa.html', '「PayPayです」と電話がかかってきた'],
+  ['guide/torihiki-kakunin.html', '心当たりのない「取引を確認して」という通知が来た'],
   ['guide/phishing.html', '偽サイトにログインしてしまった（フィッシング）'],
   ['guide/login-tsuchi.html', '身に覚えのないログイン・パスワード再設定の通知が来た'],
   ['guide/fushin-app.html', '知らないアプリを入れてしまった・遠隔操作されたかも'],
