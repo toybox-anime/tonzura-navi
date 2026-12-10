@@ -48,6 +48,7 @@ SRC = {
     "pp_kakunin_tel": ("PayPay ヘルプ：ご利用状況等の確認の連絡について（不正利用確認専用窓口）", "https://paypay.ne.jp/help/c0474/"),
     "pp_tel_notice": ("PayPay：PayPayをかたる不審な電話にご注意ください", "https://paypay.ne.jp/notice/20190703/01/"),
     "pp_login_sms": ("PayPay ヘルプ：身に覚えのないログインについてのSMSやメールが届いた", "https://paypay.ne.jp/help/c0024/"),
+    "pp_phishing": ("PayPay ヘルプ：PayPayをかたるフィッシングメールについて", "https://paypay.ne.jp/help/c0143/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -746,6 +747,40 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_kakunin_tel", "pp_tel_notice", "pp_contact"],
+    },
+    {
+        "slug": "phishing",
+        "updated": "2026-12-11",
+        "title": "PayPayを名乗るSMS・メールから、偽サイトにログインしてしまった（フィッシング）",
+        "desc": "「アカウントが利用制限されている」「不審なログインがあった」などのSMS・メールから偽サイトに誘導され、PayPayの情報を入力してしまった。よくある文面と、入力してしまったあとにやることを、PayPay公式ヘルプをもとにまとめました。",
+        "lead": "入力してしまったかもしれないときは、まず<b>自分でPayPayのパスワードを変え</b>、<b>取引履歴</b>に身に覚えのない取引がないか確かめてください。",
+        "body": """
+<h2>1. よくある文面</h2>
+<p>PayPayのヘルプでは、PayPayやほかのサービス・団体をかたる、次のようなSMS・メールが確認されているとしています（一部）。</p>
+<ul>
+<li>「アカウントが利用制限されている」</li>
+<li>「不審なログインがあった」</li>
+<li>「PayPayで決済が行われた」</li>
+<li>「PayPayアカウントを停止する」</li>
+<li>「不正利用を感知したためSMS認証してください」</li>
+<li>「携帯電話料金が高額になっている」「未払いがある」</li>
+<li>宅配業者の不在通知をよそおうもの</li>
+</ul>
+
+<h2>2. 届いただけなら</h2>
+<p>不審なSMS・メールは、<b>添付ファイルやURLを開かずに削除</b>してください。気になるときは、届いたSMS・メールのリンクではなく、PayPayアプリを自分で開いて確かめます。</p>
+
+<h2>3. 入力してしまったら</h2>
+<ol>
+<li><b>自分でパスワードを変える</b>。手順は<a href="login-tsuchi.html">身に覚えのないログイン通知のページ</a>にあります</li>
+<li>PayPayアプリの<b>取引履歴</b>で、身に覚えのない支払いや送金がないか確かめる</li>
+</ol>
+
+<h2>4. 身に覚えのない支払い・送金があったら</h2>
+<p><a href="fusei-riyou.html">身に覚えのない支払い・送金があったら</a>の手順に進んでください。補償の申請の前に、警察への届出が必要です。</p>
+<p>料金や税金の「未払い」「未納」をよそおって残高を送らせる手口は、<a href="shiranai-seikyu.html">こちらのページ</a>にまとめています。</p>
+""",
+        "sources": ["pp_phishing", "pp_login_sms", "pp_hosho"],
     },
     {
         "slug": "login-tsuchi",
