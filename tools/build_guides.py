@@ -50,6 +50,7 @@ SRC = {
     "pp_login_sms": ("PayPay ヘルプ：身に覚えのないログインについてのSMSやメールが届いた", "https://paypay.ne.jp/help/c0024/"),
     "pp_phishing": ("PayPay ヘルプ：PayPayをかたるフィッシングメールについて", "https://paypay.ne.jp/help/c0143/"),
     "pp_security": ("PayPay：不正やトラブルへの対策（被害を最小限に抑えるために）", "https://paypay.ne.jp/security/phishing/"),
+    "pp_ninsho": ("PayPay ヘルプ：アカウント認証による取引制限解除の方法", "https://paypay.ne.jp/help/c0534/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -748,6 +749,33 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_kakunin_tel", "pp_tel_notice", "pp_contact"],
+    },
+    {
+        "slug": "torihiki-kakunin",
+        "updated": "2026-12-11",
+        "title": "心当たりのない「取引を確認してください」という通知がPayPayアプリに来た",
+        "desc": "PayPayアプリのプッシュ通知やベルマークの通知で、心当たりのない取引の確認を求められた。第三者による取引の可能性と、アカウント認証の手順を、PayPay公式ヘルプをもとにまとめました。",
+        "lead": "心当たりがないなら、<b>第三者による取引が発生した可能性</b>があり、取引が制限されていることがあります。通知から<b>「不正利用を報告する」</b>に進んでください。",
+        "body": """
+<div class="alert note">これは<b>PayPayアプリの中</b>（プッシュ通知やベルマーク）に届く通知の話です。SMSやメールで届いたリンクから操作するよう求められたときは、<a href="phishing.html">偽サイトへの誘導（フィッシング）</a>を疑ってください。</div>
+
+<h2>1. どういうことか</h2>
+<p>PayPayは、第三者による不正な取引の可能性があるとき、被害が広がらないよう利用を制限することがあります。心当たりのない取引の確認を求める通知が来たときは、第三者による取引が発生した可能性があり、取引の制限がかかっていることがあるとしています。</p>
+
+<h2>2. やること（アカウント認証）</h2>
+<ol>
+<li>通知内容を確認し、メッセージをタップ</li>
+<li>取引内容の確認で<b>「不正利用を報告する」</b>をタップ</li>
+<li>「認証をはじめる」をタップして、アカウント認証を始める</li>
+<li>注意事項を確認し、「端末を確認する」をタップ</li>
+<li>被害を防ぐため、<b>心当たりのない端末を削除</b>し、<b>パスワードを変更</b>する</li>
+</ol>
+<p>認証が終わるまで、PayPayで支払いはできません。認証には<b>最長24時間</b>かかることがあります。</p>
+
+<h2>3. 身に覚えのない支払い・送金があったら</h2>
+<p>取引履歴に自分がしていない取引があれば、<a href="fusei-riyou.html">身に覚えのない支払い・送金があったら</a>の手順に進んでください。補償の申請の前に、警察への届出が必要です。</p>
+""",
+        "sources": ["pp_ninsho", "pp_hosho"],
     },
     {
         "slug": "phishing",
