@@ -11,6 +11,11 @@ SITE = "https://tonzura.nano-toy-lab.com/"
 UPDATED = "2026年12月1日"
 UPDATED_ISO = "2026-12-01"
 
+
+def jp_date(iso):
+    y, m, d = iso.split("-")
+    return f"{int(y)}年{int(m)}月{int(d)}日"
+
 SRC = {
     "pp_help": ("PayPay ヘルプ：不正利用・詐欺対策について", "https://paypay.ne.jp/help/c0176/"),
     "pp_report_how": ("PayPay ヘルプ：詐欺等の疑いがある送る・受け取るを利用した取引を報告したい", "https://paypay.ne.jp/help/c0538/"),
@@ -22,6 +27,9 @@ SRC = {
     "pp_notice2": ("PayPay：不正利用・詐欺に関するお知らせ（2026年8月）", "https://paypay.ne.jp/notice/20260828/s-01/"),
     "pp_genkinka": ("PayPay：PayPayマネーライトの現金化をうたうサービスにご注意ください（2026年11月）", "https://paypay.ne.jp/notice/20261126/s-01/"),
     "pp_terms_balance": ("PayPay残高利用規約", "https://about.paypay.ne.jp/terms/consumer/rule/balance/"),
+    "npa_goiken": ("警察庁：ご意見、各種相談・情報提供等（110番と#9110の使い分け）", "https://www.npa.go.jp/goiken_index.html"),
+    "npa_cyber": ("警察庁：サイバー事案に関する相談・通報窓口", "https://www.npa.go.jp/bureau/cyber/soudan.html"),
+    "mpd_auction": ("警視庁：身近に潜む犯罪（オークション・フリマ詐欺）への注意点", "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/auction_hurima.html"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -73,6 +81,7 @@ PAGES = [
     },
     {
         "slug": "renraku-torenai",
+        "updated": "2026-12-10",
         "title": "PayPayで送った相手と連絡が取れない・ブロックされた。最初にやること",
         "desc": "PayPayでお金を送ったあと、相手と連絡が取れなくなったときに、最初にやることを順番にまとめました。取り消せるかの確認、証拠の残し方、PayPayへの報告、相談先、手口ごとのページへの案内、家族が送ってしまったときの声のかけ方です。",
         "lead": "返事が来ない、ブロックされた。焦ると思います。まずは上から順に、ひとつずつ進めましょう。<b>相手がまだ受け取っていなければ、取り消せます。</b>",
@@ -137,6 +146,43 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_cancel", "pp_limit", "pp_report_how"],
+    },
+    {
+        "slug": "keisatsu-soudan",
+        "updated": "2026-12-10",
+        "title": "PayPayの送金被害を警察に相談する前に、そろえておくもの",
+        "desc": "PayPayで送ったお金の被害を警察に相談するとき、何を保存して持っていけばいいかをまとめました。#9110と110番の使い分け、事前の電話、PayPayへの報告もあわせて。",
+        "lead": "警察に相談すると決めたら、まずは手元の画面を保存するところから。<b>保存しておけば、説明に困りません。</b>",
+        "body": """
+<h2>1. どこに相談するか</h2>
+<ul>
+<li>いま危ない目にあっている、事件が起きている → <b>110番</b></li>
+<li>緊急ではない相談 → 警察相談専用電話 <b>#9110</b>、または最寄りの警察署（電話をかけた地域の警察の相談窓口につながります）</li>
+</ul>
+<p>ネットでの被害なら、警察庁のページから<b>オンラインで相談・通報する窓口</b>もあります（ファイルも添付できます）。</p>
+
+<h2>2. 保存しておくもの</h2>
+<p>警視庁は、ネットの取引で被害にあったとき、経緯を説明できるように次のものを保存・記録するよう案内しています。PayPayの送金に当てはめると、こうなります。</p>
+<ul>
+<li><b>お金を払ったことが分かるもの</b>：PayPayの取引履歴の画面（日時・金額・相手の表示）</li>
+<li><b>相手の情報</b>：PayPayの表示名やプロフィール画面、SNSやフリマのID・ユーザー名、分かれば名前・住所・電話番号</li>
+<li><b>知り合ったきっかけ</b>：出品ページや投稿、広告の画面とURL</li>
+<li><b>やりとり</b>：メッセージやメール、電話の内容を、<b>時系列</b>に整理したもの</li>
+</ul>
+<p>相手がアカウントややりとりを消すこともあるので、気づいたらすぐにスクショしておきましょう。</p>
+
+<h2>3. 時系列のメモを作る</h2>
+<p>「いつ・何があったか」を順番に書いたメモがあると、話が伝わりやすくなります。このサイトの<a href="../">トップページ</a>にある「記録をつけて手順を進める」で、画像と出来事を登録すると、<b>警察への相談メモ</b>が自動で作られます。データはあなたの端末の中だけに保存されます。</p>
+
+<h2>4. 警察署に行く前に電話する</h2>
+<p>警視庁・警察庁とも、<b>事前に電話で、担当者と日時や持っていく資料を相談しておくと、対応がスムーズに進む</b>と案内しています。</p>
+<p>相談した日と警察署の名前は、メモに残しておきましょう。PayPayへの報告や、次に相談するときに説明しやすくなります。</p>
+
+<h2>5. PayPayにも報告する</h2>
+<p>詐欺の疑いがある「送る・受け取る」の取引は、アプリから報告できます（<b>過去90日以内</b>の取引）。「送る」→ 相手とのチャット → 取引をタップ →「取引を報告する」の順です。くわしくは<a href="renraku-torenai.html">連絡が取れないときのページ</a>を見てください。</p>
+<p>あわせて、消費者ホットライン <b>188</b> でも相談できます。</p>
+""",
+        "sources": ["npa_goiken", "npa_cyber", "mpd_auction", "pp_report_how"],
     },
     {
         "slug": "henkin-sagi",
@@ -329,6 +375,7 @@ PAGES = [
     },
     {
         "slug": "torimodoshi-gyousha",
+        "updated": "2026-12-10",
         "title": "「被害金を取り戻せます」という広告・連絡に注意。二次被害を防ぐために",
         "desc": "詐欺の被害のあと、検索で見つけた「返金実績多数」「被害金を取り戻せる」という広告や連絡から、さらにお金を失うトラブルがあります。国民生活センターの注意喚起をもとに、よくある形と、契約する前に確かめることをまとめました。",
         "lead": "国民生活センターは2026年12月1日、被害の回復を期待させる広告や勧誘を行う事業者とのトラブルについて注意を呼びかけました。取り戻したいと思うのは当然のことです。だからこそ、契約の前に一度立ち止まってください。",
@@ -404,6 +451,7 @@ PAGES = [
     },
     {
         "slug": "genkinka",
+        "updated": "2026-12-10",
         "title": "「PayPayマネーライトを現金化します」というサービスに注意",
         "desc": "PayPayマネーライトを買い取って銀行口座に振り込む、というサービスについて、PayPayが2026年11月に注意を出しました。PayPayが認めたものではなく、使うと利用停止やアカウント閉鎖のおそれがあります。",
         "lead": "「PayPayマネーライトを買い取ります」「銀行口座に振り込みます」というサービスは、<b>PayPayが認めたものではありません</b>。PayPayは「絶対に利用しないで」と呼びかけています。",
@@ -556,7 +604,7 @@ def build():
         )
         html = TEMPLATE.format(
             title=escape(p["title"]), desc=escape(p["desc"]), url=url, site=SITE,
-            updated=UPDATED, lead=p["lead"], body=p["body"].strip(), now_box=now_box(p),
+            updated=jp_date(p.get("updated", UPDATED_ISO)), lead=p["lead"], body=p["body"].strip(), now_box=now_box(p),
             share=quote(f"{p['title']}\n{url}"), related=related, sources=sources,
         )
         (out_dir / f"{p['slug']}.html").write_text(html, encoding="utf-8")
@@ -564,7 +612,8 @@ def build():
     urls = [SITE] + [f"{SITE}guide/{p['slug']}.html" for p in PAGES] + [f"{SITE}about.html"]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sitemap += [f"  <url><loc>{u}</loc><lastmod>{UPDATED_ISO}</lastmod></url>" for u in urls]
+    lastmod = {f"{SITE}guide/{p['slug']}.html": p.get("updated", UPDATED_ISO) for p in PAGES}
+    sitemap += [f"  <url><loc>{u}</loc><lastmod>{lastmod.get(u, UPDATED_ISO)}</lastmod></url>" for u in urls]
     sitemap.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
