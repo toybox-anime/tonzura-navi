@@ -97,6 +97,7 @@ const SHARE_TEXT = `PayPayの詐欺、知っておくと防げること
 もしもの時にやることのまとめ↓`;
 const GUIDES = [
   ['guide/torikeshi.html', 'PayPayの送金は取り消せる？「受け取り待ち」なら間に合う'],
+  ['guide/gosoukin.html', '間違えて別の人に送ってしまった（誤送金）'],
   ['guide/renraku-torenai.html', '送った相手と連絡が取れない・ブロックされた'],
   ['guide/keisatsu-soudan.html', '警察に相談する前に、そろえておくもの'],
   ['guide/keikoku.html', '送るときに「警告」が出た。いったん止まって確かめること'],
