@@ -38,6 +38,8 @@ SRC = {
     "pp_pointcode_notice": ("PayPay：PayPayポイントコードの取得およびチャージに関するお知らせ（2026年10月）", "https://paypay.ne.jp/notice/20261001/s-pointcode/"),
     "pp_pointcode_help": ("PayPay ヘルプ：PayPayポイントコードからのチャージについて", "https://paypay.ne.jp/help/c0071/"),
     "pp_okomari": ("PayPay ヘルプ：送る・受け取るでお困りの場合", "https://paypay.ne.jp/help/c0432/"),
+    "pp_shiranai": ("PayPay ヘルプ：知らない人からメッセージや請求が届いた（ブロックの方法等）", "https://paypay.ne.jp/help/c0307/"),
+    "pp_minou": ("PayPay：各種サービスの未払いや公金の未納を騙るフィッシングメール・SMSにご注意ください（2026年5月）", "https://paypay.ne.jp/notice/20260518/s-01/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -266,6 +268,40 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_notice_2507", "pp_fusei_notice", "pp_riyougaku"],
+    },
+    {
+        "slug": "shiranai-seikyu",
+        "updated": "2026-12-10",
+        "title": "知らない人からPayPayの「請求」が届いた／「未払い」「未納」のメール・SMSが来た",
+        "desc": "知らない人からPayPayの請求リクエストやメッセージが届いたとき、「料金が未払い」「税金が未納」というメールやSMSでPayPayの送金を求められたときに、どうすればいいかをPayPay公式の案内をもとにまとめました。",
+        "lead": "心当たりのない請求が届いても、あわてて払わないでください。PayPayでは<b>「断る」を押せば支払いを辞退できます</b>。",
+        "body": """
+<h2>1. 知らない人から「請求」が届いた</h2>
+<p>PayPayの「送る・受け取る」では、電話番号やPayPay IDで相手を探せます。知らない人から心当たりのない請求やメッセージが届いたときは、<b>相手があて先を間違えた</b>可能性もあります。</p>
+<ul>
+<li>心当たりのない<b>請求リクエスト</b>は、<b>「断る」</b>を押すと支払いを辞退できます</li>
+<li>心当たりのない<b>メッセージ</b>は、許可せずに<b>ブロック</b>することを、PayPayはすすめています</li>
+<li>注意：<b>ブロックしている相手からでも、請求リクエストは届きます</b>。届いたら、同じように「断る」を押します</li>
+</ul>
+<p>PayPayは、トラブルを避けるため、知らない人との残高のやりとりはしないよう案内しています。</p>
+
+<h2>2. 「未払いです」「未納です」というメール・SMSが来た</h2>
+<p>クレジットカードの請求や通信料金、税金などが「未払い・未納」だというメールやSMSを送り、<b>PayPayで残高を送らせようとする手口</b>が確認されています。</p>
+<ul>
+<li>PayPayによると、<b>企業や団体への支払いに「送る・受け取る」は使われていません</b></li>
+<li>心当たりのない請求や督促のメール・SMSは、<b>URLやリンクボタンを開かずに削除</b>する</li>
+<li>本物かどうか分からないときは、メールやSMSのリンクではなく、<b>サービスの提供元や納付先の公式サイト・アプリ</b>で確かめる</li>
+<li>送ろうとして警告画面が出たら、いったん止まる（<a href="keikoku.html">警告が出たときのページ</a>）。警告が出なくても、少しでも怪しければ送らない</li>
+</ul>
+
+<h2>3. もう送ってしまったら</h2>
+<ul>
+<li>自分で送った残高は、PayPayの補償の対象外です。まずは<a href="torikeshi.html">取り消せるか</a>を確かめる</li>
+<li>詐欺の疑いがある取引は、アプリから報告できます（<a href="renraku-torenai.html">報告のしかた</a>）</li>
+<li>PayPayをかたるフィッシングなら、PayPayのフィッシング通報フォームからも報告できます</li>
+</ul>
+""",
+        "sources": ["pp_shiranai", "pp_minou", "pp_report_how"],
     },
     {
         "slug": "henkin-sagi",
