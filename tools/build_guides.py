@@ -35,6 +35,8 @@ SRC = {
     "pp_fusei_notice": ("PayPay：PayPayアカウントの不正利用や詐欺にご注意ください（2026年8月）", "https://paypay.ne.jp/notice/20260828/s-01/"),
     "pp_riyougaku": ("PayPay ヘルプ：自分で登録する利用可能額の設定方法", "https://paypay.ne.jp/help/c0202/"),
     "pp_notice_2507": ("PayPay：PayPayをかたる巧妙な詐欺やアカウントの不正利用にご注意ください（2025年7月）", "https://paypay.ne.jp/notice/20250715/s-01/"),
+    "pp_pointcode_notice": ("PayPay：PayPayポイントコードの取得およびチャージに関するお知らせ（2026年10月）", "https://paypay.ne.jp/notice/20261001/s-pointcode/"),
+    "pp_pointcode_help": ("PayPay ヘルプ：PayPayポイントコードからのチャージについて", "https://paypay.ne.jp/help/c0071/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -555,6 +557,36 @@ PAGES = [
 </ul>
 """,
         "sources": ["pp_baibai", "pp_kinshi"],
+    },
+    {
+        "slug": "pointcode",
+        "updated": "2026-12-10",
+        "title": "PayPayポイントコードを、フリマ・金券サイトで売らない・買わない",
+        "desc": "2026年10月のPayPay残高利用規約の改定で、PayPayポイントコードを人に渡すことに加えて、正規に配った人以外から手に入れたコードのチャージも禁止になりました。フリマや金券サイトでの売り買いに注意。",
+        "lead": "フリマや金券サイトで見かける「PayPayポイントコード」。<b>売るのも、買ってチャージするのも、PayPayの規約で禁止されています。</b>",
+        "body": """
+<h2>PayPayポイントコードとは</h2>
+<p>キャンペーンの主催者から伝えられる、英数字16けたのコードです。入力すると、決められた残高（PayPayポイント、またはPayPayマネーライト）に引き換えられます。</p>
+<p>PayPayポイントは銀行口座への払い出しも、人に渡すこともできません。PayPayマネーライトも、銀行口座への払い出しはできません。</p>
+
+<h2>2026年10月に変わったこと</h2>
+<p>2026年10月1日のPayPay残高利用規約の改定で、次のことが禁止行為として定められました。</p>
+<ul>
+<li>ポイントコードを、ほかの人に渡すこと（これまでどおり）</li>
+<li><b>正規に配った人以外から手に入れたポイントコードを、チャージすること</b>（新しく追加）</li>
+</ul>
+<p>PayPayは特に、<b>オークションサイト、フリマサービス、金券販売サイト</b>などで、ポイントコードを売ったり、買ってチャージしたりしないよう呼びかけています。</p>
+
+<h2>違反が見つかると</h2>
+<p>規約にもとづき、<b>予告なく、PayPay残高などの失効や、アカウントの利用制限</b>などの措置をとる場合がある、とされています。</p>
+
+<h2>あわせて知っておく</h2>
+<ul>
+<li>PayPayマネーライトを買い取って現金にする、というサービスも、PayPayが注意を出しています → <a href="genkinka.html">現金化サービスに注意</a></li>
+<li>アカウントそのものの売り買い・貸し借りも禁止です → <a href="account-baibai.html">アカウント売買に注意</a></li>
+</ul>
+""",
+        "sources": ["pp_pointcode_notice", "pp_pointcode_help"],
     },
     {
         "slug": "fusei-riyou",
