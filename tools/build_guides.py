@@ -49,6 +49,7 @@ SRC = {
     "pp_tel_notice": ("PayPay：PayPayをかたる不審な電話にご注意ください", "https://paypay.ne.jp/notice/20190703/01/"),
     "pp_login_sms": ("PayPay ヘルプ：身に覚えのないログインについてのSMSやメールが届いた", "https://paypay.ne.jp/help/c0024/"),
     "pp_phishing": ("PayPay ヘルプ：PayPayをかたるフィッシングメールについて", "https://paypay.ne.jp/help/c0143/"),
+    "pp_security": ("PayPay：不正やトラブルへの対策（被害を最小限に抑えるために）", "https://paypay.ne.jp/security/phishing/"),
     "itmedia": ("ITmedia：PayPayの誤送金はなぜ強制キャンセルできないか（2026年6月）", "https://www.itmedia.co.jp/mobile/articles/2606/13/news002.html"),
     "kokusen": ("国民生活センター：「○○ペイで返金します」と言われたら詐欺を疑って", "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen494.html"),
     "fsa": ("金融庁：被害回復等を装った詐欺（二次被害トラブル）にご注意ください（2026年9月）", "https://www.fsa.go.jp/ordinary/chuui/20260901.html"),
@@ -763,24 +764,27 @@ PAGES = [
 <li>「PayPayで決済が行われた」</li>
 <li>「PayPayアカウントを停止する」</li>
 <li>「不正利用を感知したためSMS認証してください」</li>
-<li>「携帯電話料金が高額になっている」「未払いがある」</li>
+<li>「携帯電話料金が高額になっている」「携帯電話料金の未払いがある」</li>
 <li>宅配業者の不在通知をよそおうもの</li>
 </ul>
 
 <h2>2. 届いただけなら</h2>
-<p>不審なSMS・メールは、<b>添付ファイルやURLを開かずに削除</b>してください。気になるときは、届いたSMS・メールのリンクではなく、PayPayアプリを自分で開いて確かめます。</p>
+<p>不審なSMS・メールは、<b>添付ファイルやURLを開かずに削除</b>してください。</p>
 
 <h2>3. 入力してしまったら</h2>
+<p>偽のログイン画面に携帯番号とパスワードを入力すると、IDとパスワードを盗まれ、なりすましの被害につながるおそれがあります。PayPayは、第三者にログインされていると思われるとき、被害を最小限にするために次の対応をすすめています。</p>
 <ol>
-<li><b>自分でパスワードを変える</b>。手順は<a href="login-tsuchi.html">身に覚えのないログイン通知のページ</a>にあります</li>
-<li>PayPayアプリの<b>取引履歴</b>で、身に覚えのない支払いや送金がないか確かめる</li>
+<li><b>パスワードを変える</b>：「セキュリティとプライバシー」→「ログインパスワード」→「パスワードを変更する」（くわしい手順は<a href="login-tsuchi.html">身に覚えのないログイン通知のページ</a>）</li>
+<li><b>ログイン中のすべての端末からログアウトする</b>：「セキュリティとプライバシー」→「ログインパスワード」→「端末の管理」→「全ての端末を削除してログアウト」</li>
+<li>PayPayのカスタマーサポート（<b>0120-990-634</b>、24時間）に連絡する</li>
 </ol>
+<p>あわせて、PayPayアプリの<b>取引履歴</b>で、身に覚えのない支払いや送金がないか確かめてください。</p>
 
 <h2>4. 身に覚えのない支払い・送金があったら</h2>
 <p><a href="fusei-riyou.html">身に覚えのない支払い・送金があったら</a>の手順に進んでください。補償の申請の前に、警察への届出が必要です。</p>
 <p>料金や税金の「未払い」「未納」をよそおって残高を送らせる手口は、<a href="shiranai-seikyu.html">こちらのページ</a>にまとめています。</p>
 """,
-        "sources": ["pp_phishing", "pp_login_sms", "pp_hosho"],
+        "sources": ["pp_phishing", "pp_security", "pp_login_sms", "pp_hosho"],
     },
     {
         "slug": "login-tsuchi",
