@@ -573,7 +573,6 @@ const fontBtn = document.getElementById('fontBtn');
 function applyFont() {
   document.documentElement.classList.toggle('big', !!state.big);
   fontBtn.textContent = state.big ? '文字 小' : '文字 大';
-  fontBtn.setAttribute('aria-pressed', state.big ? 'true' : 'false');
 }
 fontBtn.onclick = () => { state.big = !state.big; save(); applyFont(); };
 applyFont();
