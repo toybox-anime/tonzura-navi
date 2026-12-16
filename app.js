@@ -573,6 +573,7 @@ const fontBtn = document.getElementById('fontBtn');
 function applyFont() {
   document.documentElement.classList.toggle('big', !!state.big);
   fontBtn.textContent = state.big ? '文字 小' : '文字 大';
+  fontBtn.setAttribute('aria-pressed', state.big ? 'true' : 'false');
 }
 fontBtn.onclick = () => { state.big = !state.big; save(); applyFont(); };
 applyFont();
@@ -795,7 +796,7 @@ function renderCase(c) {
   const tab = route.tab || 'steps';
   const tabs = [['steps', '手順'], ['evidence', '証拠'], ['docs', '文書'], ['info', '情報']];
   $app.innerHTML = `
-    <div class="tabs">${tabs.map(([k, l]) => `<button class="tab ${tab === k ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div>
+    <div class="tabs">${tabs.map(([k, l]) => `<button class="tab ${tab === k ? 'on' : ''}" data-tab="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>
     <div id="pane"></div>`;
   $app.querySelectorAll('.tab').forEach(b => b.onclick = () => { route.tab = b.dataset.tab; render(); });
   const pane = $app.querySelector('#pane');
