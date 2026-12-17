@@ -795,7 +795,7 @@ function renderCase(c) {
   const tab = route.tab || 'steps';
   const tabs = [['steps', '手順'], ['evidence', '証拠'], ['docs', '文書'], ['info', '情報']];
   $app.innerHTML = `
-    <div class="tabs">${tabs.map(([k, l]) => `<button class="tab ${tab === k ? 'on' : ''}" data-tab="${k}">${l}</button>`).join('')}</div>
+    <div class="tabs">${tabs.map(([k, l]) => `<button class="tab ${tab === k ? 'on' : ''}" data-tab="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>
     <div id="pane"></div>`;
   $app.querySelectorAll('.tab').forEach(b => b.onclick = () => { route.tab = b.dataset.tab; render(); });
   const pane = $app.querySelector('#pane');
