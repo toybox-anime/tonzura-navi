@@ -69,7 +69,7 @@ function daysSince(iso) {
 }
 function toast(msg) {
   const t = document.getElementById('toast');
-  t.textContent = msg; t.classList.add('show');
+  msg = String(msg); t.textContent = msg; t.classList.add('show');
   clearTimeout(toast._t); // 長い案内（保存失敗など）は、読み終える前に消えないよう長めに出す
   toast._t = setTimeout(() => t.classList.remove('show'), Math.min(9000, Math.max(2200, 1500 + msg.length * 150)));
 }
