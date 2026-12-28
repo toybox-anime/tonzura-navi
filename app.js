@@ -90,7 +90,7 @@ function download(name, text, type = 'text/plain') {
 const v = (c, k, ph) => (c[k] && String(c[k]).trim()) || `【${ph}】`;
 
 // ---------- 共有（予防のために広める） ----------
-const SITE_URL = 'https://tonzura.nano-toy-lab.com/';
+const SITE_URL = 'https://toybox-anime.github.io/tonzura-navi/';
 const SHARE_TEXT = `PayPayの詐欺、知っておくと防げること
 ・「PayPayで返金します」と言われて操作すると、逆にお金を送らされる手口がある
 ・相手が「受け取り待ち」のうちなら、送金は取り消せる
@@ -662,8 +662,6 @@ function progressOf(c) {
   return { done, total: steps.length, next: steps.find(s => !(c.done && c.done[s.key])) };
 }
 
-// 引っ越し先のアドレス。ここで開いたときは「アドレスが変わります」のお知らせを出さない
-const NEW_HOST = 'tonzura.nano-toy-lab.com';
 function renderHome() {
   const cases = state.cases.slice().sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
   $app.innerHTML = `
@@ -677,8 +675,6 @@ function renderHome() {
     <button class="btn sub-btn block" id="newBtn">記録をつけて手順を進める</button>
 
     ${cases.length ? '<h2>あなたの記録</h2>' : ''}
-    ${cases.length && location.hostname !== NEW_HOST ? `<div class="alert note"><b>このサイトのアドレスが近く変わります</b>（新しいアドレス：tonzura.nano-toy-lab.com）。<br>アドレスが変わると、いまの記録と画像は自動では引き継がれません。いまのうちに書き出しておき、新しいアドレスで「読み込む」と、そのまま続きから使えます。
-      <div class="row" style="margin-top:8px"><button class="btn sub-btn small" id="moveExportBtn">いまの記録を書き出す（JSON）</button></div></div>` : ''}
     ${cases.map(c => {
       const p = progressOf(c);
       const due = c.remindAt && c.remindAt <= today();
@@ -730,8 +726,6 @@ function renderHome() {
   $app.querySelector('#loanBtn').onclick = () => go({ name: 'loan' });
   $app.querySelector('#contactBtn').onclick = () => go({ name: 'contacts' });
   $app.querySelector('#exportBtn').onclick = exportAll;
-  const moveExportBtn = $app.querySelector('#moveExportBtn');
-  if (moveExportBtn) moveExportBtn.onclick = exportAll;
   $app.querySelector('#importFile').onchange = importAll;
 }
 
