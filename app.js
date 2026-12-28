@@ -677,7 +677,7 @@ function renderHome() {
     <button class="btn sub-btn block" id="newBtn">記録をつけて手順を進める</button>
 
     ${cases.length ? '<h2>あなたの記録</h2>' : ''}
-    ${cases.length && location.hostname === LEAVING_HOST ? `<div class="alert note"><b>このサイトのアドレスが近く元に戻ります</b>（戻り先：toybox-anime.github.io/tonzura-navi/）。<br>戻ったあとは、このアドレスでは開けなくなり、いまの記録と画像は自動では引き継がれません。いまのうちに書き出しておき、戻ったあとに元のアドレスで「読み込む」と、そのまま続きから使えます。
+    ${cases.length && location.hostname === LEAVING_HOST ? `<div class="alert note"><b>このサイトのアドレスが近く元に戻ります</b>（戻り先：toybox-anime.github.io/tonzura-navi/）。<br>戻ったあとは、このアドレスでは開けなくなり、いまの記録と画像は自動では引き継がれません。いまのうちに書き出しておき、戻ったあとに元のアドレスで「読み込む」と、そのまま続きから使えます。<br>なお、元のアドレスに以前（2026年12月9日より前）の記録が残っている場合、読み込むとその記録は置き換わります。
       <div class="row" style="margin-top:8px"><button class="btn sub-btn small" id="moveExportBtn">いまの記録を書き出す（JSON）</button></div></div>` : ''}
     ${cases.map(c => {
       const p = progressOf(c);
