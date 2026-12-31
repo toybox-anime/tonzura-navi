@@ -8,8 +8,8 @@ from html import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://toybox-anime.github.io/tonzura-navi/"
-UPDATED = "2026年12月22日"
-UPDATED_ISO = "2026-12-22"
+UPDATED = "2026年12月31日"
+UPDATED_ISO = "2026-12-31"
 
 
 def jp_date(iso):
